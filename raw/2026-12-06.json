@@ -103,5 +103,26 @@
     "texts": []
    }
   ]
+ },
+ {
+  "at": "2026-12-06T16:01:44.293Z",
+  "sources": [
+   {
+    "name": "TVCF",
+    "url": "https://tvcf.co.kr/",
+    "ok": false,
+    "reason": "사이트가 자동 접속을 막음 (HTTP 403)",
+    "at": "2026-12-06T16:01:42.879Z",
+    "texts": []
+   },
+   {
+    "name": "Prompt Motion",
+    "url": "https://prompt-motion.com/?type=prompt&tag=charts",
+    "ok": false,
+    "reason": "사이트가 자동 접속을 막음 (HTTP 403)",
+    "at": "2026-12-06T16:01:43.425Z",
+    "texts": []
+   }
+  ]
  }
 ]
